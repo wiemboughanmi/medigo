@@ -34,7 +34,7 @@ flutter:
     - assets/images/icones/
     - assets/images/logo/
     - assets/images/speciality/
-    - .env 
+    - .env
 
   fonts:
     - family: Inter

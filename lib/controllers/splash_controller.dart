@@ -5,7 +5,7 @@ class SplashController extends GetxController {
   @override
   void onInit() {
     Future.delayed(Duration(seconds: 2), () {
-      Get.offAllNamed(AppRoute.omboarding);
+      Get.offAllNamed(AppRoute.onboarding);
     });
     super.onInit();
   }

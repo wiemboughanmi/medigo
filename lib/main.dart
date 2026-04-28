@@ -16,12 +16,9 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       title: 'config.appName',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple)),
-   getPages: getPages,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+      ),
+      getPages: getPages,
     );
-  
   }
-  
 }
-
-
